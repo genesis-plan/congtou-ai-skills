@@ -1,7 +1,5 @@
 # 葱头 AI 技能仓库
 
-> **English** — A set of practical, Chinese-first AI agent skills: a resume optimizer that scores a resume against a job description and then rewrites it, an old-photo restoration order assistant, and a Xiaohongshu (RED) copywriting + compliance checker. Each folder is a drop-in agent skill (`SKILL.md` at its root). MIT licensed, free to use.
-
 普通人（尤其零基础、中老年）能直接装上就用的中文 AI 技能。每个技能都是一个 `SKILL.md` 加配套的 references / scripts，放进任何支持 Agent Skills 的客户端即可使用。
 
 作者：会思考的葱头（抖音 55726640404）· 599 粉的普通创作者，不是技术大牛，做的都是自己每天真在用的东西。
@@ -35,6 +33,16 @@ python scripts/score.py --jd jd.txt --resume resume.txt
 - 选题与标题、正文结构、口语化改写
 - AI 味黑名单：哪些词一看就是机器写的
 - 合规清单：极限词、医疗功效、引流话术的踩线点
+
+## 仓库结构
+
+```
+skills/
+  resume-optimizer/     简历优化器（SKILL.md + scripts/score.py + references/）
+  old-photo-restore/    老照片修复接单助手
+  xhs-shuwen-ops/       小红书薯味文案与合规助手
+LICENSE                 MIT
+```
 
 ## 安装
 
